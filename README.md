@@ -14,7 +14,7 @@ Works in Claude, Claude Code and Cowork on a desktop or laptop browser that supp
 ## What this plugin contains
 
 - `skills/open-screen-recorder/SKILL.md`: instructions telling Claude how to open the recorder, wait for your approval and review the recording.
-- `.mcp.json`: a connection to the hosted Screen Recorder MCP server at `https://screenrecordforai.com/connect/mcp`. It runs no local code.
+- `.mcp.json`: a connection to the hosted Screen Recorder MCP server at `https://screenrecordforai.com/claude/mcp`. It runs no local code.
 
 ## Account and sign-in
 

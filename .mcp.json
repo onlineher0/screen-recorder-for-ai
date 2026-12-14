@@ -2,7 +2,7 @@
   "mcpServers": {
     "screen-recorder": {
       "type": "http",
-      "url": "https://screenrecordforai.com/connect/mcp"
+      "url": "https://screenrecordforai.com/claude/mcp"
     }
   }
 }
