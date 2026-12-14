@@ -1,0 +1,16 @@
+{
+  "name": "screen-recorder-for-ai",
+  "displayName": "Screen Recorder for AI",
+  "version": "0.13.5",
+  "description": "Open Screen Recorder beside your chat, narrate a tab or window, and get feedback on the recording you approve.",
+  "author": {
+    "name": "Mersudin Forbes",
+    "url": "https://screenrecordforai.com/"
+  },
+  "homepage": "https://screenrecordforai.com/",
+  "license": "LicenseRef-Proprietary",
+  "keywords": ["screen recording", "narration", "feedback", "bug report", "transcript"],
+  "icon": "./assets/screen-recorder-plugin.png",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json"
+}
