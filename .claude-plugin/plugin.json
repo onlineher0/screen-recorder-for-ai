@@ -1,7 +1,7 @@
 {
   "name": "screen-recorder-for-ai",
   "displayName": "Screen Recorder for AI",
-  "version": "0.13.7",
+  "version": "0.13.8",
   "description": "Open Screen Recorder beside your chat, narrate a tab or window, and get feedback on the recording you approve.",
   "author": {
     "name": "Mersudin Forbes",
@@ -19,5 +19,10 @@
   ],
   "icon": "./.claude-plugin/icon.png",
   "skills": "./skills/",
-  "mcpServers": "./.mcp.json"
+  "mcpServers": {
+    "screen-recorder": {
+      "type": "http",
+      "url": "https://screenrecordforai.com/claude/mcp"
+    }
+  }
 }
