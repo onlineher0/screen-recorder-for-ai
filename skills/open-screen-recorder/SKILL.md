@@ -5,7 +5,7 @@ description: Record and narrate a tab or window with Screen Recorder for AI, the
 
 # Screen Recorder for AI
 
-Use the connected Screen Recorder tools when the user asks to start a screen recording or invokes this skill. Call `open_screen_recorder` once. Keep the session's pairing values (ID, read key and nonce) for tool calls in this conversation.
+Use the connected Screen Recorder tools when the user asks to start a screen recording or invokes this skill. Call `open_screen_recorder` once. A recorder link works for 15 minutes. If the current link is more than 10 minutes old and nothing has been shared yet, call `open_screen_recorder` again for a fresh link before opening it. Keep the session's pairing values (ID, read key and nonce) for tool calls in this conversation.
 
 ## Open and share
 
