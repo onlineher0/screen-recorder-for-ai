@@ -9,9 +9,12 @@ Use the connected Screen Recorder tools when the user asks to start a screen rec
 
 ## Open and share
 
-1. If the connected tool offers an **Open recorder** action, tell the user to choose it. Otherwise offer a single **Open your recorder** link using the exact `captureUrl` in this private conversation. The link opens Screen Recorder for the signed-in account that started this session. Ask the user to use that account if the browser prompts for sign-in. Keep pairing values in tool calls. Use a desktop or laptop browser that supports tab or window capture.
+1. If the connected tool offers an **Open recorder** action, tell the user to choose it. In Claude Code, or anywhere you can open a web page in the user's own default browser (Chrome or Edge, for example), open the exact `captureUrl` there for them, then also show it as a single **Open your recorder** link in case it did not open. Otherwise offer only the **Open your recorder** link. Do not open it in the app's built-in browser pane: that pane blocks the microphone and screen capture. The link opens Screen Recorder for the signed-in account that started this session. Ask the user to use that account if the browser prompts for sign-in. Keep pairing values in tool calls. Use a desktop or laptop browser that supports tab or window capture.
 2. The user chooses what to capture, optionally narrates, then stops and reviews the transcript and screen overview. Tell them to approve what they want to share and select **Share recording**. Keep the recorder open for moment requests. The original video and audio stay on the user's device.
-3. Give the link in an interim message. Immediately call `wait_for_recording` with the original pairing and `waitSeconds: 25` in this turn, including while the user opens the link. Repeat on `waiting` without asking for another message. Review the clip on `ready`. Stop on cancellation, error or when the 15-minute waiting window ends. Only if the host has stopped waiting, the user can choose **Copy review request** and send it in this conversation.
+3. Give the link in an interim message.
+   - In Claude Code and Cowork, keep the chat free while the user records: call `wait_for_recording` with the original pairing and `waitSeconds: 25` at most twice, then end your turn and tell the user to say when they have shared the recording. When they next write, call `wait_for_recording` with the same pairing and review the clip on `ready`.
+   - Elsewhere, immediately call `wait_for_recording` with the original pairing and `waitSeconds: 25` in this turn, including while the user opens the link. Repeat on `waiting` without asking for another message, and review the clip on `ready`.
+   - Stop on cancellation, error or when the 15-minute waiting window ends. Only if waiting has stopped, the user can choose **Copy review request** and send it in this conversation.
 
 ## Review
 
