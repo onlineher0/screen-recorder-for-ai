@@ -1,8 +1,8 @@
 {
   "name": "screen-recorder-for-ai",
   "displayName": "Screen Recorder for AI",
-  "version": "0.13.8",
-  "description": "Open Screen Recorder beside your chat, narrate a tab or window, and get feedback on the recording you approve.",
+  "version": "0.13.9",
+  "description": "Record your screen with narration in Claude, Claude Code and Cowork, then get AI feedback on the recording you approve.",
   "author": {
     "name": "Mersudin Forbes",
     "url": "https://screenrecordforai.com/"
@@ -11,11 +11,26 @@
   "privacyPolicyUrl": "https://screenrecordforai.com/privacy",
   "license": "LicenseRef-Proprietary",
   "keywords": [
+    "screen recorder",
     "screen recording",
+    "screen recording for AI",
+    "screen recording in Claude",
+    "screen recording in Claude Code",
+    "screen recording in Cowork",
+    "record screen",
+    "screen capture",
+    "tab recording",
+    "window recording",
     "narration",
-    "feedback",
+    "voice narration",
+    "narrated walkthrough",
+    "video feedback",
+    "UI feedback",
+    "design review",
     "bug report",
-    "transcript"
+    "QA testing",
+    "transcript",
+    "walkthrough"
   ],
   "icon": "./.claude-plugin/icon.png",
   "skills": "./skills/",
