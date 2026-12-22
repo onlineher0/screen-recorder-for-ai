@@ -18,7 +18,7 @@ Works in Claude, Claude Code and Cowork on a desktop or laptop browser that supp
 
 ## Account and sign-in
 
-The first time you use it, Claude asks you to sign in with OAuth at screenrecordforai.com (Google or an emailed link/code). A free monthly recording allowance applies; your usage and limits are shown on your account page.
+Adding the plugin doesn't connect the recorder by itself. The first time, open the plugin's **Connectors** tab in Claude, connect Screen Recorder and sign in at screenrecordforai.com (Google or an emailed link/code). If you ask for the recorder before that, Claude shows you where to go. A free monthly recording allowance applies; your usage and limits are shown on your account page.
 
 ## Data handling
 
