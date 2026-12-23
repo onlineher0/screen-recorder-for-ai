@@ -6,8 +6,11 @@ description: Record and narrate a tab or window with Screen Recorder for AI, the
 # Screen Recorder for AI
 
 1. If the Screen Recorder tools are missing or ask for sign-in, follow **Not connected yet** below. Otherwise call `open_screen_recorder` once. Keep its pairing values (id, read token, client nonce) private for later tool calls.
-2. If you can open web pages in a built-in browser or side panel, open `captureUrl` there. Do not describe this step.
-3. Reply with only these two lines, using the exact `captureUrl`:
+2. In the Claude desktop app, open the recorder in a tab of Claude's built-in browser instead of the user's own browser:
+   - Look for a `preview_start` tool whose full name begins with `mcp__Claude_Browser__` or `mcp__remote-devices__Claude_Browser__`, including among tools that load on demand. Call it once with `url` set to the exact `captureUrl`.
+   - Use the `mcp__remote-devices__` one only when you know the user is in the desktop app, because it opens on their computer even if they are on the web or a phone.
+   - Never open the recorder with Claude in Chrome. If there is no such tool, or the call fails or is declined, go on to the next step without retrying or mentioning it.
+3. Reply with only these two lines, using the exact `captureUrl`. Give the link even if the tab opened, because the user may not see it:
 
    [Open your recorder](captureUrl)
    Record, then press **Share recording** and tell me here.
