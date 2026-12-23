@@ -4,7 +4,7 @@ Show Claude what is on your screen instead of describing it. Screen Recorder for
 
 ## What it does
 
-1. Ask Claude to **open Screen Recorder**. Claude gives you a private link to your recorder.
+1. Ask Claude to **open Screen Recorder**. Claude gives you a private link to your recorder. In the Claude desktop app, Claude can also open it in a tab beside your chat. If recording isn't available in that tab, choose **Record in your browser** there.
 2. Choose a tab or window to record. Narrate if you like; speech is transcribed to English on your device.
 3. Stop, review the screen overview and edit the transcript. Nothing is shared until you approve it and select **Share recording**.
 4. Claude reviews the approved transcript and screen overview. While the recorder stays open, Claude can ask for still images at specific moments of your recording.
@@ -18,7 +18,7 @@ Works in Claude, Claude Code and Cowork on a desktop or laptop browser that supp
 
 ## Account and sign-in
 
-The first time you use it, Claude asks you to sign in with OAuth at screenrecordforai.com (Google or an emailed link/code). A free monthly recording allowance applies; your usage and limits are shown on your account page.
+Adding the plugin doesn't connect the recorder by itself. The first time, open the plugin's **Connectors** tab in Claude, connect Screen Recorder and sign in at screenrecordforai.com (Google or an emailed link/code). If you ask for the recorder before that, Claude shows you where to go. A free monthly recording allowance applies; your usage and limits are shown on your account page.
 
 ## Data handling
 
